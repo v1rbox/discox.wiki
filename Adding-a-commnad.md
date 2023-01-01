@@ -32,6 +32,8 @@ If you want to just catch all the following arguments in a joined one, eg. `v!te
 
 In your command you have access to `self.bot`, `self.manager`, `self.db` and `self.logger`, to work with the database we can look at the following example
 
+## Accessing the database
+
 ```py
 from bot.config import Config, Embed
 from bot.base import Command
