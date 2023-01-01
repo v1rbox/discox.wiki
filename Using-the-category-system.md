@@ -80,3 +80,5 @@ class ModCategory(Category):
 ```
 
 And now we have the behavior we described before
+
+In your command you want to have the typical usage text without including the category prefix, if it was `kick <user> <reason>` before you want to keep it this way, nothing has changed here, that's also one of the great things about this framework :D
