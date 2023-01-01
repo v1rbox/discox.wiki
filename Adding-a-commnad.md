@@ -58,3 +58,20 @@ class cmd(Command):
         # [...]
 ```
 Simply we access the self.db attribute to open a cursor and access our data.
+
+## Embeds
+
+In the project we changed a bit how embeds work, we have a default format that of cause can be overwritten if necessary. You can use all the default attributes and methods from [the discord py documentation](https://discordpy.readthedocs.io/en/stable/api.html?highlight=embed#discord.Embed).
+
+As well as this we implemented a set color method to set the default color, by default embed colors are green. You need to use this to set the color of the embed, here is an example.
+
+```py
+from bot.config import Config, Embed
+
+embed = Embed(title="Hello world!")
+embed.set_color("red")
+```
+
+The embed object will now be red. Supported colors currently are `green` and `red`.
+
+The v1rbox embeds follow the same template to have a more consistent look and experience for the end user.
