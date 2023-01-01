@@ -1,5 +1,3 @@
-## Setting up events
-
 All events live in /bot/events, the filename you use can be anything eg. `reaction_add`, `member_join` etc.
 
 To register an event define a class within your file named `event`, here is an example
