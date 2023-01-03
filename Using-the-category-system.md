@@ -15,6 +15,7 @@ class FunCategory(Category):
     """ A command category instance. """
     name = "fun"
     prefix = None
+    commands: List[Command] = []
 
     def check_permissions(self, message: discord.Message) -> bool:
         return True
@@ -22,6 +23,8 @@ class FunCategory(Category):
 # [...]
 
 ```
+
+Do not edit commands variable, that is used by the system
 
 Here we define a super simple category with no special settings other than the ability to group commands neatly.
 
@@ -42,6 +45,7 @@ class ModCategory(Category):
     """ A command category instance. """
     name = "mod"
     prefix = None
+    commands: List[Command] = []
 
     def check_permissions(self, message: discord.Message) -> bool:
         # Check for a specific role in the member
@@ -71,6 +75,7 @@ class ModCategory(Category):
     """ A command category instance. """
     name = "mod"
     prefix = "mod" # <--
+    commands: List[Command] = []
 
     def check_permissions(self, message: discord.Message) -> bool:
         # Check for a specific role in the member
