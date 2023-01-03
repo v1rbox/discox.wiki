@@ -72,6 +72,8 @@ embed = Embed(title="Hello world!")
 embed.set_color("red")
 ```
 
-The embed object will now be red. Supported colors currently are `green` and `red`.
+The embed object will now be red. Supported colors currently are:
+
+![image](https://user-images.githubusercontent.com/56993729/210341896-faaf2e64-2212-4a0c-8832-29737b40a98a.png)
 
 The v1rbox embeds follow the same template to have a more consistent look and experience for the end user.
