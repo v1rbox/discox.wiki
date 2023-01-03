@@ -74,6 +74,6 @@ embed.set_color("red")
 
 The embed object will now be red. Supported colors currently are:
 
-![image](https://user-images.githubusercontent.com/56993729/210341896-faaf2e64-2212-4a0c-8832-29737b40a98a.png)
+![image](https://user-images.githubusercontent.com/56993729/210344470-1b5a6ebf-0f42-400a-8cfb-b36edeab9598.png)
 
 The v1rbox embeds follow the same template to have a more consistent look and experience for the end user.
