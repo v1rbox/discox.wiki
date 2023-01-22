@@ -34,30 +34,25 @@ In your command you have access to `self.bot`, `self.manager`, `self.db` and `se
 
 ## Accessing the database
 
+The database can be found in the file `bot/sql.py` to use it in your app you can access self.db, current supported methods are
+
 ```py
-from bot.config import Config, Embed
-from bot.base import Command
-
-class cmd(Command):
-
-    name = "request"
-    usage = "request <title> [description]"
-    description = "Add some recommendation to the server. Support multiple commands to deal with."
-
-    async def execute(self, arguments, message) -> None:
-        # [...]
-
-        cursor = await self.db.cursor()
-
-        await cursor.execute(
-            "INSERT INTO request(Title, Description) VALUES(?, ?)", (title, text_info))
-        await self.db.commit()
-
-        await cursor.close()
-
-        # [...]
+        await self.db.raw_exec_commit(
+            "INSERT INTO levels(exp, level, user_id) VALUES (?,?,?)",
+            (exp, lvl, arguments[0]),
+        )
 ```
-Simply we access the self.db attribute to open a cursor and access our data.
+
+```py
+        result = await self.db.raw_exec_select(
+            f"SELECT exp, level FROM levels WHERE user_id = '?'",
+            (user.id,)
+        )
+```
+
+raw_exec_commit takes in the sql statment and values of that, it will automatically connect to the database and close it as well, the _commit will automatically commit your statement and _select will return a list of tuples
+
+Simply we access the self.db attribute to get our data.
 
 ## Embeds
 
