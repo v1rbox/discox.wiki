@@ -24,7 +24,16 @@ class cmd(Command):
 ```
 In this example we create a class with the name ping, to execute the command we will use `<prefix>ping`
 
-The usage attribute describes how to use the command, this is useful info for our help system and argument parser. A element wrapped in `[]` is required while `<>` is optional.
+The usage attribute describes how to use the command, this is useful info for our help system and argument parser. A element wrapped in `<>` is required while `[]` is optional.
+
+To specify the datatype we can add a colon, eg.
+
+- `[user:member]` Will return the member running the command if nothing is specified
+- `<count:int>` Converts the result to an integer
+- `<multiplier:float>` Converts to a float
+- `<frfr:bool>` Converts it to a boolean (true/false)
+
+Of cause all of these work with both optional and required arguments, only the bits after `:` counts as the typecasting, default type is str 
 
 When the user gives an argument it is possible to wrap it in quotes to input multiple words.
 
@@ -49,6 +58,8 @@ The database can be found in the file `bot/sql.py` to use it in your app you can
             (user.id,)
         )
 ```
+
+After porting to using MySQL both `?` and `%s` are supported, `?` will be replaced with `%s` on runtime.
 
 raw_exec_commit takes in the sql statment and values of that, it will automatically connect to the database and close it as well, the _commit will automatically commit your statement and _select will return a list of tuples
 
