@@ -31,7 +31,7 @@ Then simply start / enable it with systemd
 stsystemctl start mariadb
 ```
 
-The client expects a user `root@localhost` with the password of `''` aka no password. It will automatically set everything up from there when running for the first time
+The client expects a user `root@localhost`. It will automatically set everything up from there when running for the first time. It will make a database schema `discox`.
 
 ### Configuring the bot
 
