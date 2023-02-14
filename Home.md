@@ -15,7 +15,7 @@ Tho before we start lets get you up and running with your own running discord bo
 1. Install poetry (`pip install poetry`) and GNU make (should came with most linux distros or if windows then you can install it with winget by `winget install -e --id GnuWin32.Make`)
 2. Clone Discox's repository
 3. Run `make init`
-4. Setup the database, see [link](#setting-up-the-mysql-database).
+4. Setup the database, see [setting-up-the-mysql-database](#setting-up-the-mysql-database).
 4. Edit `.env` file with example provided in .env.example, see [configuring-the-bot](#configuring-the-bot).
 5. Run your bot up with `make run`
 6. If you want to add your own dependencies you could with `poetry add <package>` like pip
