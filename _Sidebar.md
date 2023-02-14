@@ -9,6 +9,8 @@
    - [Custom permission checker? :0](https://github.com/v1rbox/discox/wiki/Using-the-category-system#using-permissions)
    - [Custom group command prefix, frfr](https://github.com/v1rbox/discox/wiki/Using-the-category-system#using-permissions)
 
+---
+
 *Never gonna give you up*  
 *Never gonna let you down*
 
