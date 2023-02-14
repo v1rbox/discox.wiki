@@ -1,3 +1,5 @@
+## Thank you for contributing!
+
 1. [Getting started / setup](https://github.com/v1rbox/discox/wiki)
 2. [Your first command](https://github.com/v1rbox/discox/wiki/Adding-a-commnad)
    - [Using the database system](https://github.com/v1rbox/discox/wiki/Adding-a-commnad#accessing-the-database)
